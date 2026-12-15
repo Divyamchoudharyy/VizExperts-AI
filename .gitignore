@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated inspection results
+outputs/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
